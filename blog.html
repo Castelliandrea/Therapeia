@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Blog · Therapeia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="">
+    <header>
+        <div class="wrap nav"><a class="logo" href="index.html"><svg viewBox="0 0 40 40" fill="none" stroke="#E2631F"
+                    stroke-width="2" stroke-linecap="round">
+                    <circle cx="20" cy="20" r="17" />
+                    <path d="M20 32V18M20 24c-4-1-7-4-8-8M20 22c4-1 7-4 8-8M20 18c-2-2-3-5-3-8M20 18c2-2 3-5 3-8" />
+                </svg>Therapeia</a>
+            <input type="checkbox" id="burger">
+            <nav class="menu"><a href="professionisti.html" class="">Professionisti</a><a href="aree.html" class="">Aree
+                    di intervento</a><a href="eventi.html" class="">Eventi</a><a href="blog.html" class="on">Blog</a><a
+                    href="academy.html" class="">Academy</a><a href="chi-siamo.html" class="">Chi siamo</a></nav>
+            <a class="btn p sm hd-cta" href="#richiedi">Richiedi informazioni</a><label for="burger"
+                class="bl">&#9776;</label>
+        </div>
+    </header>
+    <div class="wrap">
+        <div class="ph">
+            <h1>Blog</h1>
+            <p>Approfondimenti, consigli e informazioni utili per prenderti cura di te.</p>
+        </div>
+        <div class="grid3">
+            <div class="card">
+                <div class="im">                  <img src="img/blog1.jpg" alt="Therapeia Edizioni"></div>
+                <div class="bd"><span class="tag">Prevenzione</span>
+                    <div class="dt">21 gennaio 2027</div>
+                    <h3>Prevenzione dopo i 50 anni: piccoli gesti per stare bene, a lungo</h3>
+                    <p class="mt"><a class="lnk" href="#">Leggi &rarr;</a></p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="im">                  <img src="img/blog2.jpg" alt="Therapeia Edizioni"></div>
+                <div class="bd"><span class="tag">Movimento</span>
+                    <div class="dt">6 febbraio 2027</div>
+                    <h3>Movimento e benessere mentale: come sono collegati</h3>
+                    <p class="mt"><a class="lnk" href="#">Leggi &rarr;</a></p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="im">                  <img src="img/blog3.jpg" alt="Therapeia Edizioni"></div>
+                <div class="bd"><span class="tag">Nutrizione</span>
+                    <div class="dt">20 febbraio 2027</div>
+                    <h3>Alimentazione equilibrata: consigli pratici per ogni età</h3>
+                    <p class="mt"><a class="lnk" href="#">Leggi &rarr;</a></p>
+                </div>
+            </div>
+        </div>
+        <p style="color:var(--m);font-size:13px;margin-top:20px">Articoli illustrativi, da far validare dai
+            professionisti prima della pubblicazione.</p>
+    </div>
+    <footer>
+        <div class="wrap">
+            <div><b>Therapeia</b><br>Salute e Ben-essere Integrativo<br>Via degli Abeti 346, Pesaro</div>
+            <div>Tel. 0721 1535906<br>segreteria@gruppotherapeia.it<br>Lun–Ven 9:00–13:00 / 15:00–19:00</div>
+            <div>Mockup grafico del progetto universitario: contenuti, nomi e date sono illustrativi.</div>
+        </div>
+    </footer>
+    <div class="sticky"><a class="btn p" href="#richiedi">Richiedi informazioni</a></div>
+    <div class="modal" id="richiedi">
+        <div class="box"><a class="x" href="#">&times;</a>
+            <h3>Richiedi informazioni</h3>
+            <p class="s">Ti ricontatteremo per indicarti il professionista più adatto.</p>
+            <label>Nome e cognome</label><input type="text">
+            <label>Telefono</label><input type="tel">
+            <label>Email</label><input type="email">
+            <label>Area di interesse (facoltativa)</label><select>
+                <option>Seleziona un'area</option>
+                <option>Prevenzione e salute</option>
+                <option>Movimento e benessere</option>
+                <option>Ascolto e supporto psicologico</option>
+                <option>Fisioterapia e postura</option>
+                <option>Alimentazione e nutrizione</option>
+                <option>Una condizione di salute</option>
+            </select>
+            <label>Messaggio (facoltativo)</label><textarea></textarea>
+            <p class="pv">Non inserire dati sanitari nel messaggio. <br><input type="checkbox" style="width:auto"> Ho
+                letto l'informativa sulla privacy.</p>
+            <a class="btn p" href="#">Invia richiesta</a>
+        </div>
+    </div>
+</body>
+
+</html>
