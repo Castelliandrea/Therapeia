@@ -23,6 +23,7 @@
                 class="bl">&#9776;</label>
         </div>
     </header>
+
     <div class="wrap">
         <div class="ph">
             <h1>Chi siamo</h1>
@@ -42,10 +43,12 @@
             <div>
                 <h2>Sei un professionista?</h2>
                 <p>Scopri le opportunità di collaborazione, confronto e formazione e gli spazi di coworking di
-                    Therapeia.</p><a class="btn p sm" href="#richiedi">Richiedi informazioni</a>
+                    Therapeia.</p>
+                <a class="btn p sm" href="#professionisti-form">Collabora con noi</a>
             </div>
         </div>
     </div>
+
     <footer>
         <div class="wrap">
             <div><b>Therapeia</b><br>Salute e Ben-essere Integrativo<br>Via degli Abeti 346, Pesaro</div>
@@ -53,58 +56,87 @@
             <div>Mockup grafico del progetto universitario: contenuti, nomi e date sono illustrativi.</div>
         </div>
     </footer>
+
     <div class="sticky"><a class="btn p" href="#richiedi">Richiedi informazioni</a></div>
-   <div class="modal" id="professionisti-form">
-  <div class="box">
-    <a class="x" href="#">&times;</a>
-    <h3>Collabora con Therapeia</h3>
-    <p class="s">Raccontaci chi sei e di che cosa ti occupi. La segreteria ti risponderà per valutare insieme la collaborazione.</p>
 
-    <label>Nome e cognome</label>
-    <input type="text">
+    <!-- MODULO CLIENTI -->
+    <div class="modal" id="richiedi">
+        <div class="box"><a class="x" href="#">&times;</a>
+            <h3>Richiedi informazioni</h3>
+            <p class="s">Ti ricontatteremo per indicarti il professionista più adatto.</p>
+            <label>Nome e cognome</label><input type="text">
+            <label>Telefono</label><input type="tel">
+            <label>Email</label><input type="email">
+            <label>Area di interesse (facoltativa)</label>
+            <select>
+                <option>Seleziona un'area</option>
+                <option>Prevenzione e salute</option>
+                <option>Movimento e benessere</option>
+                <option>Ascolto e supporto psicologico</option>
+                <option>Fisioterapia e postura</option>
+                <option>Alimentazione e nutrizione</option>
+                <option>Una condizione di salute</option>
+            </select>
+            <label>Messaggio (facoltativo)</label><textarea></textarea>
+            <p class="pv">Non inserire dati sanitari nel messaggio. <br><input type="checkbox" style="width:auto"> Ho
+                letto l'informativa sulla privacy.</p>
+            <a class="btn p" href="#">Invia richiesta</a>
+        </div>
+    </div>
 
-    <label>Professione e titolo</label>
-    <input type="text" placeholder="Es. psicologa, fisioterapista, medico...">
+    <!-- MODULO PROFESSIONISTI -->
+    <div class="modal" id="professionisti-form">
+        <div class="box">
+            <a class="x" href="#">&times;</a>
+            <h3>Collabora con Therapeia</h3>
+            <p class="s">Raccontaci chi sei e di che cosa ti occupi. La segreteria ti risponderà per valutare insieme
+                la collaborazione.</p>
 
-    <label>Area di competenza</label>
-    <select>
-      <option>Seleziona un'area</option>
-      <option>Prevenzione e salute</option>
-      <option>Movimento e benessere</option>
-      <option>Ascolto e supporto psicologico</option>
-      <option>Fisioterapia e postura</option>
-      <option>Alimentazione e nutrizione</option>
-      <option>Altro</option>
-    </select>
+            <label>Nome e cognome</label>
+            <input type="text">
 
-    <label>Ordine o albo e numero di iscrizione</label>
-    <input type="text" placeholder="Se applicabile">
+            <label>Professione e titolo</label>
+            <input type="text" placeholder="Es. psicologa, fisioterapista, medico...">
 
-    <label>Di che cosa sei interessato/a?</label>
-    <select>
-      <option>Seleziona</option>
-      <option>Spazi di coworking</option>
-      <option>Collaborazione con altri professionisti</option>
-      <option>Formazione con Therapeia Academy</option>
-      <option>Eventi e incontri pubblici</option>
-    </select>
+            <label>Area di competenza</label>
+            <select>
+                <option>Seleziona un'area</option>
+                <option>Prevenzione e salute</option>
+                <option>Movimento e benessere</option>
+                <option>Ascolto e supporto psicologico</option>
+                <option>Fisioterapia e postura</option>
+                <option>Alimentazione e nutrizione</option>
+                <option>Altro</option>
+            </select>
 
-    <label>Telefono</label>
-    <input type="tel">
+            <label>Ordine o albo e numero di iscrizione</label>
+            <input type="text" placeholder="Se applicabile">
 
-    <label>Email</label>
-    <input type="email">
+            <label>Di che cosa sei interessato/a?</label>
+            <select>
+                <option>Seleziona</option>
+                <option>Spazi di coworking</option>
+                <option>Collaborazione con altri professionisti</option>
+                <option>Formazione con Therapeia Academy</option>
+                <option>Eventi e incontri pubblici</option>
+            </select>
 
-    <label>Curriculum o sito (facoltativo)</label>
-    <input type="file">
+            <label>Telefono</label>
+            <input type="tel">
 
-    <label>Messaggio (facoltativo)</label>
-    <textarea></textarea>
+            <label>Email</label>
+            <input type="email">
 
-    <p class="pv"><input type="checkbox" style="width:auto"> Ho letto l'informativa sulla privacy.</p>
-    <a class="btn p" href="#">Invia candidatura</a>
-  </div>
-</div>
+            <label>Curriculum o sito (facoltativo)</label>
+            <input type="file">
+
+            <label>Messaggio (facoltativo)</label>
+            <textarea></textarea>
+
+            <p class="pv"><input type="checkbox" style="width:auto"> Ho letto l'informativa sulla privacy.</p>
+            <a class="btn p" href="#">Invia candidatura</a>
+        </div>
+    </div>
 </body>
 
 </html>
