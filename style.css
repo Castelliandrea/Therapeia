@@ -237,7 +237,7 @@ h2 {
 
 .mission small {
     letter-spacing: 2px;
-    color: var(--ic);
+    color: var(--o);
     font-size: 12px;
     font-weight: 700
 }
@@ -737,3 +737,5 @@ footer .wrap {
   .nav{height:64px}
   nav.menu{top:64px}
 }
+.tit-arancio{color:var(--o)}
+
